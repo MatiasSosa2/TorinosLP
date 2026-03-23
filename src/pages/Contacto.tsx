@@ -250,6 +250,35 @@ export default function Contacto() {
                       <Send size={16} />
                     </button>
                   </form>
+
+                  <div className="relative mt-8 overflow-hidden border border-white/10 bg-torinos-gray-900 shadow-[0_24px_70px_rgba(0,0,0,0.35)]">
+                    <div className="relative aspect-video overflow-hidden">
+                      <iframe
+                        title="Ubicación de Torinos en Google Maps"
+                        src={GOOGLE_MAPS_EMBED_URL}
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        className="absolute inset-0 h-full w-full scale-[1.02] border-0 [filter:grayscale(1)_invert(0.92)_contrast(1.15)_brightness(0.55)_hue-rotate(180deg)_saturate(0.35)]"
+                        allowFullScreen
+                      />
+                      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.08),transparent_28%),linear-gradient(180deg,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.2)_40%,rgba(0,0,0,0.72)_100%)] pointer-events-none" />
+                      <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5">
+                        <div>
+                          <span className="text-[10px] tracking-[0.3em] uppercase text-white/60">
+                            Gonnet, La Plata
+                          </span>
+                        </div>
+                        <a
+                          href={GOOGLE_MAPS_DIRECTIONS_URL}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="shrink-0 border border-white/15 bg-white/5 px-4 py-3 text-[10px] tracking-[0.25em] uppercase text-white transition-all hover:border-torinos-amber/40 hover:bg-torinos-amber/10 hover:text-torinos-amber"
+                        >
+                          Abrir mapa
+                        </a>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               )}
             </SectionReveal>
@@ -286,83 +315,47 @@ export default function Contacto() {
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-1 gap-6 xl:grid-cols-[1.05fr_0.95fr] xl:items-stretch">
-                      <div className="relative overflow-hidden border border-white/10 bg-torinos-gray-900 shadow-[0_24px_70px_rgba(0,0,0,0.35)] min-h-[420px] xl:min-h-0">
-                        <div className="relative h-full min-h-[420px] overflow-hidden">
-                          <iframe
-                            title="Ubicación de Torinos en Google Maps"
-                            src={GOOGLE_MAPS_EMBED_URL}
-                            loading="lazy"
-                            referrerPolicy="no-referrer-when-downgrade"
-                            className="absolute inset-0 h-full w-full scale-[1.02] border-0 [filter:grayscale(1)_invert(0.92)_contrast(1.15)_brightness(0.55)_hue-rotate(180deg)_saturate(0.35)]"
-                            allowFullScreen
-                          />
-                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.08),transparent_28%),linear-gradient(180deg,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.2)_40%,rgba(0,0,0,0.72)_100%)] pointer-events-none" />
-                          <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5">
-                            <div>
-                              <span className="text-[10px] tracking-[0.3em] uppercase text-white/60">
-                                Gonnet, La Plata
-                              </span>
-                              <p className="mt-2 max-w-sm text-sm text-white/85">
-                                Mapa con tratamiento visual dark para mantener el tono del sitio.
-                              </p>
-                            </div>
-                            <a
-                              href={GOOGLE_MAPS_DIRECTIONS_URL}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="shrink-0 border border-white/15 bg-white/5 px-4 py-3 text-[10px] tracking-[0.25em] uppercase text-white transition-all hover:border-torinos-amber/40 hover:bg-torinos-amber/10 hover:text-torinos-amber"
-                            >
-                              Abrir mapa
-                            </a>
-                          </div>
-                        </div>
+                    <div className="group flex items-start gap-4 bg-torinos-gray-900/30 border border-white/5 p-6 hover:border-torinos-amber/20 transition-all duration-500">
+                      <div className="w-10 h-10 border border-torinos-amber/20 flex items-center justify-center shrink-0 group-hover:bg-torinos-amber/10 transition-colors">
+                        <Clock size={18} className="text-torinos-amber" />
                       </div>
+                      <div>
+                        <h4 className="text-white text-sm font-medium mb-1">Horarios</h4>
+                        <p className="text-torinos-gray-400 text-sm">
+                          Restaurante: Mar a Dom, 20:00 - 01:00<br />
+                          Eat Market: Lun a Sáb, 10:00 - 20:00
+                        </p>
+                      </div>
+                    </div>
 
-                      <div className="space-y-6">
-                        <div className="group flex items-start gap-4 bg-torinos-gray-900/30 border border-white/5 p-6 hover:border-torinos-amber/20 transition-all duration-500 h-full">
-                          <div className="w-10 h-10 border border-torinos-amber/20 flex items-center justify-center shrink-0 group-hover:bg-torinos-amber/10 transition-colors">
-                            <Clock size={18} className="text-torinos-amber" />
-                          </div>
-                          <div>
-                            <h4 className="text-white text-sm font-medium mb-1">Horarios</h4>
-                            <p className="text-torinos-gray-400 text-sm">
-                              Restaurante: Mar a Dom, 20:00 - 01:00<br />
-                              Eat Market: Lun a Sáb, 10:00 - 20:00
-                            </p>
-                          </div>
-                        </div>
-
-                        <div className="group flex items-start gap-4 bg-torinos-gray-900/30 border border-white/5 p-6 hover:border-torinos-amber/20 transition-all duration-500 h-full">
-                          <div className="w-10 h-10 border border-torinos-amber/20 flex items-center justify-center shrink-0 group-hover:bg-torinos-amber/10 transition-colors">
-                            <Mail size={18} className="text-torinos-amber" />
-                          </div>
-                          <div>
-                            <h4 className="text-white text-sm font-medium mb-1">Email</h4>
-                            <p className="text-torinos-gray-400 text-sm">info@torinos.com.ar</p>
-                          </div>
-                        </div>
-
-                        <div className="bg-torinos-gray-900/30 border border-white/5 p-6 h-full">
-                          <h4 className="text-white text-sm font-medium mb-4">Seguinos en Instagram</h4>
-                          <a
-                            href="https://www.instagram.com/torinoslp/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="flex items-center gap-4 text-torinos-gray-400 hover:text-white transition-colors group"
-                          >
-                            <div className="w-12 h-12 border border-white/10 flex items-center justify-center group-hover:border-torinos-amber group-hover:bg-torinos-amber/10 transition-all duration-300">
-                              <Instagram size={22} />
-                            </div>
-                            <div>
-                              <span className="text-white text-sm block">@torinoslp</span>
-                              <span className="text-torinos-gray-600 text-xs">#CulturaTorinos</span>
-                            </div>
-                          </a>
-                        </div>
+                    <div className="group flex items-start gap-4 bg-torinos-gray-900/30 border border-white/5 p-6 hover:border-torinos-amber/20 transition-all duration-500">
+                      <div className="w-10 h-10 border border-torinos-amber/20 flex items-center justify-center shrink-0 group-hover:bg-torinos-amber/10 transition-colors">
+                        <Mail size={18} className="text-torinos-amber" />
+                      </div>
+                      <div>
+                        <h4 className="text-white text-sm font-medium mb-1">Email</h4>
+                        <p className="text-torinos-gray-400 text-sm">info@torinos.com.ar</p>
                       </div>
                     </div>
                   </div>
+                </div>
+
+                <div className="bg-torinos-gray-900/30 border border-white/5 p-6">
+                  <h4 className="text-white text-sm font-medium mb-4">Seguinos en Instagram</h4>
+                  <a
+                    href="https://www.instagram.com/torinoslp/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-4 text-torinos-gray-400 hover:text-white transition-colors group"
+                  >
+                    <div className="w-12 h-12 border border-white/10 flex items-center justify-center group-hover:border-torinos-amber group-hover:bg-torinos-amber/10 transition-all duration-300">
+                      <Instagram size={22} />
+                    </div>
+                    <div>
+                      <span className="text-white text-sm block">@torinoslp</span>
+                      <span className="text-torinos-gray-600 text-xs">#CulturaTorinos</span>
+                    </div>
+                  </a>
                 </div>
               </div>
             </SectionReveal>
