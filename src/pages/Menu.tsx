@@ -144,7 +144,7 @@ export default function Menu() {
                     : 'text-torinos-gray-400 hover:text-white hover:bg-white/5'
                 }`}
               >
-                <span className="mr-1.5">{cat.icon}</span>
+                <cat.icon className="mr-1.5 inline-block text-sm align-[-0.125em]" />
                 {cat.title}
               </button>
             ))}

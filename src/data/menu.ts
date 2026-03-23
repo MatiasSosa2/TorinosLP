@@ -1,3 +1,17 @@
+import type { IconType } from 'react-icons'
+import {
+  MdChildCare,
+  MdDinnerDining,
+  MdKebabDining,
+  MdLocalFireDepartment,
+  MdLocalPizza,
+  MdOutdoorGrill,
+  MdRestaurantMenu,
+  MdTableRestaurant,
+} from 'react-icons/md'
+import { FaCheese, FaHamburger, FaIceCream, FaLeaf } from 'react-icons/fa'
+import { GiChickenOven } from 'react-icons/gi'
+
 export interface MenuItem {
   name: string
   description: string
@@ -8,7 +22,7 @@ export interface MenuCategory {
   id: string
   title: string
   subtitle: string
-  icon: string
+  icon: IconType
   items: MenuItem[]
 }
 
@@ -17,7 +31,7 @@ export const menuData: MenuCategory[] = [
     id: 'entradas',
     title: 'Entradas',
     subtitle: 'Para arrancar la mesa',
-    icon: '🔥',
+    icon: MdRestaurantMenu,
     items: [
       { name: 'Empanada de Humita', description: 'Con salsa picante' },
       { name: 'Empanada de Ternera', description: 'Cortada a cuchillo con salsa yasgua' },
@@ -31,7 +45,7 @@ export const menuData: MenuCategory[] = [
     id: 'tablas',
     title: 'Tablas para Compartir',
     subtitle: 'Ideales para la mesa',
-    icon: '🧀',
+    icon: FaCheese,
     items: [
       { name: 'Tabla Caliente de Quesos', description: 'Provoleta, tequeños de tybo, muzzarella apanada y croquetas de queso azul' },
       { name: 'Tabla Crocante de Mar', description: 'Merluza rebozada, rabas a la romana, gambas al ajillo y cazuela de mejillones' },
@@ -41,7 +55,7 @@ export const menuData: MenuCategory[] = [
     id: 'achuras',
     title: 'Achuras & Embutidos',
     subtitle: 'El preludio de la parrilla',
-    icon: '🥩',
+    icon: MdKebabDining,
     items: [
       { name: 'Chorizo', description: 'Chorizo artesanal a la parrilla' },
       { name: 'Morcilla', description: 'Morcilla criolla a la brasa' },
@@ -55,7 +69,7 @@ export const menuData: MenuCategory[] = [
     id: 'brasas',
     title: 'Carne a las Brasas',
     subtitle: 'Incluye guarnición: papas fritas, ensalada mixta o de papa y huevo, puré de papas o kabutia',
-    icon: '🔥',
+    icon: MdOutdoorGrill,
     items: [
       { name: 'Bife de Chorizo', description: '500 grs', badge: 'Clásico' },
       { name: 'Medio Bife de Chorizo', description: '300 grs' },
@@ -76,7 +90,7 @@ export const menuData: MenuCategory[] = [
     id: 'cocina',
     title: 'Cocina',
     subtitle: 'Platos de autor con identidad propia',
-    icon: '👨‍🍳',
+    icon: MdDinnerDining,
     items: [
       { name: 'Bife de Chorizo a la Plancha', description: 'Huevo a la plancha, pimiento asado, papas y panceta' },
       { name: 'Bife de Chorizo Verdeo', description: 'Con salsa de verdeo, papas fritas y jamón' },
@@ -97,7 +111,7 @@ export const menuData: MenuCategory[] = [
     id: 'horno',
     title: 'Horno',
     subtitle: 'Pizzas flat artesanales',
-    icon: '🍕',
+    icon: MdLocalPizza,
     items: [
       { name: 'Pizza Flat Margherita', description: 'Muzzarella, salsa de tomate, albahaca' },
       { name: 'Pizza Flat Caramelizada', description: 'Cebolla caramelizada, queso azul y muzzarella' },
@@ -108,7 +122,7 @@ export const menuData: MenuCategory[] = [
     id: 'kamado',
     title: 'Kamado',
     subtitle: 'Ahumados y parrilla especial',
-    icon: '💨',
+    icon: MdLocalFireDepartment,
     items: [
       { name: 'Ribs Ahumadas', description: 'Barbacoa de porter y papa rellena', badge: 'Estrella' },
       { name: 'Brochette de Pollo', description: 'Con vegetales' },
@@ -121,7 +135,7 @@ export const menuData: MenuCategory[] = [
     id: 'milanesas',
     title: 'Milanesas',
     subtitle: 'Las de siempre, como nunca',
-    icon: '🍖',
+    icon: GiChickenOven,
     items: [
       { name: 'Milanesa de Ojo de Bife', description: 'Papas bastón y provenzal' },
       { name: 'Milanesa Fugazzetta', description: 'De ojo de bife con papas fritas' },
@@ -135,7 +149,7 @@ export const menuData: MenuCategory[] = [
     id: 'burgers',
     title: 'Burgers, Sandwichs & Rolls',
     subtitle: 'Street food con alma de parrilla',
-    icon: '🍔',
+    icon: FaHamburger,
     items: [
       { name: 'Hamburguesa de Ternera', description: '120 grs, cheddar, panceta y BBQ' },
       { name: 'Hamburguesa Doble', description: '120 grs, queso azul, cebolla crispy y mayo de ajo' },
@@ -149,7 +163,7 @@ export const menuData: MenuCategory[] = [
     id: 'ensaladas',
     title: 'Ensaladas',
     subtitle: 'Frescura en cada plato',
-    icon: '🥗',
+    icon: FaLeaf,
     items: [
       { name: 'Ensalada de Rúcula', description: 'Peras, queso brie, remolachas y almendras' },
       { name: 'Caesar Salad', description: 'Con pollo salteado, panceta, croutones y parmesano' },
@@ -160,7 +174,7 @@ export const menuData: MenuCategory[] = [
     id: 'infantil',
     title: 'Menú Infantil',
     subtitle: 'Para los más chicos',
-    icon: '⭐',
+    icon: MdChildCare,
     items: [
       { name: 'Milanesa', description: 'Con papas fritas o puré' },
       { name: 'Ñoquis o Fideos', description: 'Con fileto o crema' },
@@ -171,7 +185,7 @@ export const menuData: MenuCategory[] = [
     id: 'postres',
     title: 'Postres',
     subtitle: 'El broche de oro',
-    icon: '🍫',
+    icon: FaIceCream,
     items: [
       { name: 'Queso y Dulce', description: 'Queso y dulce artesanal' },
       { name: 'Flan Casero', description: 'Con dulce de leche y crema chantilly' },
